@@ -1,35 +1,38 @@
-<h1 align="center">Hi 👋, I'm Parth Sabhadiya</h1>
-<h3 align="center">I am did my Master's in Computer Science from University of Texas at Dallas. I completed my Bachelor's from Gujarat Technological University. I have interest of working as full stack developer.</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/c1dcb74cc1c1835b1d716f5051499a2814c683c806b15f04b0eba492863703e9/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+<h1 align="center">Hi, I'm Parth Sabhadiya 👋</h1>
+<h3 align="center">Senior DevOps Engineer in Boston · Kubernetes, progressive delivery and AI for operations</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=parthsabhadiya&label=Profile%20views&color=0e75b6&style=flat" alt="parthsabhadiya" /> </p>
+I'm a Senior DevOps Engineer at **Imprivata**, where I work on Amazon EKS, Argo CD, Argo Rollouts, Istio and Terraform. Most of my time goes into making releases safe (blue/green and canary with Argo Rollouts) and into building AI assistants that help engineers troubleshoot Kubernetes clusters in plain language.
 
-- 🔭 I’m currently working with [Imprivata as DevOps Engineer](https://www.imprivata.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand_exact&utm_term=imprivata&utm_id=813924226&gclid=Cj0KCQjw_O2lBhCFARIsAB0E8B9bYcf6RXg3CAOTviIX2ecYyzskiI1DQJcj-Brn614t8JBYJGbaVGMaAoEHEALw_wcB)
+- 🔭 **Now:** running progressive delivery on EKS with Argo Rollouts, and building LLM-based DevOps assistants on Amazon Bedrock
+- 🌱 **Open source:** contributing to the Argo project and other CNCF tools ([recent PR](https://github.com/argoproj-labs/rollout-extension/pull/122))
+- 🎓 **Studying:** M.S. in Artificial Intelligence at New England College (2026–). M.S. in Computer Science, The University of Texas at Dallas (2023)
+- 📜 **Certified:** Certified Kubernetes Application Developer (CKAD), AWS Cloud Practitioner
+- 🧑‍⚖️ **Community:** IEEE member, hackathon judge (HackHarvard, HackUMass, SBUHacks, WHACK 2026)
 
-- 🌱 I’m currently learning **React, Node and Python**
+### 📝 Research and writing
+- *A Threat Model for Agentic DevOps Assistants*, IEEE TPS 2026 (co-author)
+- *From Advisor to Operator*, WLLFM workshop at IEEE BigData 2026 (co-author)
+- *Generative AI and Intelligent Systems* (book, 2026, co-author)
+- On Medium: [Prompt Injection Is the SQL Injection of Cloud Operations](https://medium.com/@sabhadiyaparth85/prompt-injection-is-the-sql-injection-of-cloud-operations-e94688a83d60), part of a series on AI, cloud and security
 
-- 👨‍💻 All of my projects are available at [https://github.com/ParthSabhadiya](https://github.com/ParthSabhadiya)
+### 🛠️ What I work with
+**Cloud & platform:** Kubernetes (EKS), Argo CD, Argo Rollouts, Istio, Helm, Docker, Terraform, AWS, Azure, CI/CD  
+**AI/ML:** Amazon Bedrock, LangChain, PyTorch, LLM agents, NLP  
+**Languages:** Go, Python, Rust, Java, TypeScript, Scala, SQL, Bash  
+**Data:** Kafka, S3, PostgreSQL, MongoDB, Snowflake  
+**Security & observability:** Dynatrace, Wiz, CrowdStrike, Snyk, SonarQube
 
-- 💬 Ask me about **Java, Angular, SQL**
-
-- 📫 How to reach me **sabhadiyaparth85@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1blmxCVsvLeGS5fW2b4ops1fEwWlgtCYr/view?usp=sharing](https://drive.google.com/file/d/1blmxCVsvLeGS5fW2b4ops1fEwWlgtCYr/view?usp=sharing)
-
-- ⚡ Fun fact **I like to do Meditation and GYM**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/parthsabhadiya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="parthsabhadiya" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/parthsabhadiya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/parthsabhadiya/" height="30" width="40" /></a>
-<a href="https://discord.gg/1003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="1003" height="30" width="40" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=kubernetes,aws,terraform,docker,go,python,rust,java,ts,kafka,postgres,linux,githubactions&perline=13" alt="tech stack" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+### 📌 Projects
+- **Distributed KV & MapReduce engine** (Java): Raft-replicated key-value store with crash recovery, plus a fault-tolerant MapReduce framework with sharding
+- **Credit card management system** (Rust, Actix Web, PostgreSQL): card lifecycle, statements and payments with type-safe backend logic
+- **TutorIT** (Java, Spring Boot, MongoDB): booking, scheduling and ratings backend for an online tutoring platform
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=parthsabhadiya&show_icons=true&locale=en&layout=compact" alt="parthsabhadiya" /></p>
+### 🏆 Earlier
+Winner of SARTHACK'19 and runner-up at Smart India Hackathon 2020.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=parthsabhadiya&show_icons=true&locale=en" alt="parthsabhadiya" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=parthsabhadiya&" alt="parthsabhadiya" /></p>
+### 📫 Get in touch
+[LinkedIn](https://www.linkedin.com/in/parthsabhadiya/) · [Medium](https://medium.com/@sabhadiyaparth85) · sabhadiyaparth85@gmail.com
