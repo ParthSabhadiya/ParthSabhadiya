@@ -5,14 +5,14 @@ I'm a Senior DevOps Engineer at **Imprivata**, where I work on Amazon EKS, Argo 
 
 - 🔭 **Now:** running progressive delivery on EKS with Argo Rollouts, and building LLM-based DevOps assistants on Amazon Bedrock
 - 🌱 **Open source:** contributing to the Argo project and other CNCF tools ([recent PR](https://github.com/argoproj-labs/rollout-extension/pull/122))
-- 🎓 **Studying:** M.S. in Artificial Intelligence at New England College (2026–). M.S. in Computer Science, The University of Texas at Dallas (2023)
+- 🎓 **Education:** M.S. in Computer Science, The University of Texas at Dallas (2023)
 - 📜 **Certified:** Certified Kubernetes Application Developer (CKAD), AWS Cloud Practitioner
 - 🧑‍⚖️ **Community:** IEEE member, hackathon judge (HackHarvard, HackUMass, SBUHacks, WHACK 2026)
 
 ### 📝 Research and writing
-- *A Threat Model for Agentic DevOps Assistants*, IEEE TPS 2026 (co-author)
-- *From Advisor to Operator*, WLLFM workshop at IEEE BigData 2026 (co-author)
-- *Generative AI and Intelligent Systems* (book, 2026, co-author)
+- [*A Threat Model for Agentic DevOps Assistants*](https://parthsabhadiya.github.io/threat-model-agentic-devops.html), IEEE TPS 2026 (first author)
+- [*From Advisor to Operator*](https://parthsabhadiya.github.io/llm-agent-autonomy-scale.html), WLLFM workshop at IEEE BigData 2026 (first author)
+- [*Generative AI and Intelligent Systems*](https://parthsabhadiya.github.io/generative-ai-book.html) (book, 2026, co-author)
 - On Medium: [Prompt Injection Is the SQL Injection of Cloud Operations](https://medium.com/@sabhadiyaparth85/prompt-injection-is-the-sql-injection-of-cloud-operations-e94688a83d60), part of a series on AI, cloud and security
 
 ### 🛠️ What I work with
@@ -35,4 +35,4 @@ I'm a Senior DevOps Engineer at **Imprivata**, where I work on Amazon EKS, Argo 
 Winner of SARTHACK'19 and runner-up at Smart India Hackathon 2020.
 
 ### 📫 Get in touch
-[LinkedIn](https://www.linkedin.com/in/parthsabhadiya/) · [Medium](https://medium.com/@sabhadiyaparth85) · sabhadiyaparth85@gmail.com
+[Website](https://parthsabhadiya.github.io/) · [LinkedIn](https://www.linkedin.com/in/parthsabhadiya/) · [Medium](https://medium.com/@sabhadiyaparth85) · sabhadiyaparth85@gmail.com
