@@ -14,6 +14,7 @@ I'm a Senior DevOps Engineer at **Imprivata**, where I work on Amazon EKS, Argo 
 - [*From Advisor to Operator*](https://parthsabhadiya.github.io/llm-agent-autonomy-scale.html), WLLFM workshop at IEEE BigData 2026 (first author)
 - [*Generative AI and Intelligent Systems*](https://parthsabhadiya.github.io/generative-ai-book.html) (book, 2026, co-author)
 - On Medium: [Prompt Injection Is the SQL Injection of Cloud Operations](https://medium.com/@sabhadiyaparth85/prompt-injection-is-the-sql-injection-of-cloud-operations-e94688a83d60), part of a series on AI, cloud and security
+- In TechBullion: [Building the Safety Net Cloud Operations Never Had](https://techbullion.com/parth-hareshbhai-sabhadiya-is-building-the-safety-net-cloud-operations-never-had/) (contributed feature, 2026)
 
 ### 🛠️ What I work with
 **Cloud & platform:** Kubernetes (EKS), Argo CD, Argo Rollouts, Istio, Helm, Docker, Terraform, AWS, Azure, CI/CD  
